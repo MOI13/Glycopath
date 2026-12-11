@@ -1,0 +1,30 @@
+# Data: synthetic CAMDA files and everything derived from them (never commit)
+data/raw/*
+data/clean/*
+!data/raw/.gitkeep
+!data/clean/.gitkeep
+
+# Outputs: tables and model results stay local until CAMDA terms allow sharing
+output/*
+!output/.gitkeep
+
+# Large or data-like file types anywhere in the repo
+*.json
+*.rds
+*.RData
+*.rda
+*.csv
+*.csv.gz
+*.parquet
+*.docx
+
+# R and RStudio
+.Rhistory
+.Rapp.history
+.Rproj.user/
+.Ruserdata
+*.Rproj
+
+# OS files
+.DS_Store
+Thumbs.db
